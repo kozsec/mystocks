@@ -1,10 +1,9 @@
 {
-  "updated_at": "2026-12-02T13:52:12+09:00",
+  "updated_at": "2026-12-03T18:19:26+09:00",
   "period_days": 7,
   "tdnet_provider": "Yanoshin TDnet WEB-API（非公式）",
-  "official_sources_checked": 55,
+  "official_sources_checked": 56,
   "official_sources_failed": [
-    "4665.T",
     "1928.T",
     "8227.T",
     "6902.T",
@@ -48,22 +47,166 @@
       "url": "https://www.tel.co.jp/ir/calendar/index.html"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
+      "ticker": "2897.T",
+      "company": "日清食品",
+      "title": "æ¥æ¸ é£åã°ã«ã¼ãã®ãã¬ã¹ãªãªã¼ã¹",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.nissin.com/jp/news/pressrelease/"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "2897.T",
+      "company": "日清食品",
+      "title": "ä¼ç¤¾äººäºã«ã¤ãã¦",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://cdn.nissin.com/gr-documents/attachments/news_posts/14013/63e889993d21f9a4/original/20261203-1.pdf?1796261327"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "9470.T",
+      "company": "学研HD",
+      "title": "2026年12月03日 独立役員届出書 （101KB）",
+      "source": "公式IR",
+      "category": "人事・組織",
+      "url": "https://www.gakken.co.jp/ja/ir/news/auto_20261203591020/pdfFile.pdf"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "9470.T",
+      "company": "学研HD",
+      "title": "2026年12月03日 2026年定時株主総会招集通知 （1,840KB）",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.gakken.co.jp/ja/ir/news/auto_20261201589701/pdfFile.pdf"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "9470.T",
+      "company": "学研HD",
+      "title": "2026年12月03日 2026年定時株主総会その他の電子提供措置事項（交付書面省略事項） （507KB）",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.gakken.co.jp/ja/ir/news/auto_20261201589702/pdfFile.pdf"
+    },
+    {
+      "date": "2026-12-03",
       "ticker": "4063.T",
       "company": "信越化学工業",
-      "title": "IR 自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ pdf IR 自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ pdf その他 コンプライアンス相談・通報制度の変更について pdf ニュースリリース 信越化学、出光興産株式会社とカーボンニュートラルに向けて、 CO₂固定化材料「カルカーボ®」を配合したPVC材料を共同開発 pdf IR 2027年3月期半期報告書を掲載しました IR 自己株式取得に係る事項の決定に関するお知らせ pdf IR コミットメント型自己株式取得（FCSR）における事後調整のお知らせ pdf その他 2027年信越化学グループオリジナルカレンダーをプレゼントいたします IR 2027年3月期第2四半期 決算説明電話会議要旨（Q&A）を掲載しました IR 2027年3月期第2四半期決算を発表いたしました 1/85 « 先頭 1 2 … 85 最後 »",
+      "title": "IR 12月1日放送の日経CNBC『トップに聞く』に社長の斉藤が出演いたしました IR 自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ pdf IR 自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ pdf その他 コンプライアンス相談・通報制度の変更について pdf ニュースリリース 信越化学、出光興産株式会社とカーボンニュートラルに向けて、 CO₂固定化材料「カルカーボ®」を配合したPVC材料を共同開発 pdf IR 2027年3月期半期報告書を掲載しました IR 自己株式取得に係る事項の決定に関するお知らせ pdf IR コミットメント型自己株式取得（FCSR）における事後調整のお知らせ pdf その他 2027年信越化学グループオリジナルカレンダーをプレゼントいたします IR 2027年3月期第2四半期 決算説明電話会議要旨（Q&A）を掲載しました 1/85 « 先頭 1 2 … 85 最後 »",
       "source": "公式IR",
       "category": "決算・業績",
       "url": "https://www.shinetsu.co.jp/jp/category/news/ir/?paged=2"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "ticker": "4063.T",
       "company": "信越化学工業",
-      "title": "IR 自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ pdf IR 自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ pdf その他 コンプライアンス相談・通報制度の変更について pdf ニュースリリース 信越化学、出光興産株式会社とカーボンニュートラルに向けて、 CO₂固定化材料「カルカーボ®」を配合したPVC材料を共同開発 pdf IR 2027年3月期半期報告書を掲載しました IR 自己株式取得に係る事項の決定に関するお知らせ pdf IR コミットメント型自己株式取得（FCSR）における事後調整のお知らせ pdf その他 2027年信越化学グループオリジナルカレンダーをプレゼントいたします IR 2027年3月期第2四半期 決算説明電話会議要旨（Q&A）を掲載しました IR 2027年3月期第2四半期決算を発表いたしました 1/85 « 先頭 1 2 … 85 最後 »",
+      "title": "IR 12月1日放送の日経CNBC『トップに聞く』に社長の斉藤が出演いたしました IR 自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ pdf IR 自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ pdf その他 コンプライアンス相談・通報制度の変更について pdf ニュースリリース 信越化学、出光興産株式会社とカーボンニュートラルに向けて、 CO₂固定化材料「カルカーボ®」を配合したPVC材料を共同開発 pdf IR 2027年3月期半期報告書を掲載しました IR 自己株式取得に係る事項の決定に関するお知らせ pdf IR コミットメント型自己株式取得（FCSR）における事後調整のお知らせ pdf その他 2027年信越化学グループオリジナルカレンダーをプレゼントいたします IR 2027年3月期第2四半期 決算説明電話会議要旨（Q&A）を掲載しました 1/85 « 先頭 1 2 … 85 最後 »",
       "source": "公式IR",
       "category": "決算・業績",
       "url": "https://www.shinetsu.co.jp/jp/category/news/ir/?paged=85"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "4063.T",
+      "company": "信越化学工業",
+      "title": "2026.12.03 IR 12月1日放送の日経CNBC『トップに聞く』に社長の斉藤が出演いたしました",
+      "source": "公式IR",
+      "category": "人事・組織",
+      "url": "https://www.shinetsu.co.jp/jp/news/ir/12%e6%9c%881%e6%97%a5%e6%94%be%e9%80%81%e3%81%ae%e6%97%a5%e7%b5%8ccnbc%e3%80%8e%e3%83%88%e3%83%83%e3%83%97%e3%81%ab%e8%81%9e%e3%81%8f%e3%80%8f%e3%81%ab%e7%a4%be%e9%95%b7%e3%81%ae%e6%96%89%e8%97%a4/"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "3612.T",
+      "company": "ワールド",
+      "title": "ワールド:国内小売事業 2027年2月期 月次売上概況（11月度）",
+      "source": "TDnet",
+      "category": "その他",
+      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591344.pdf"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "2503.T",
+      "company": "キリン",
+      "title": "キリンＨＤ:自己株式の取得状況に関するお知らせ",
+      "source": "TDnet",
+      "category": "資本政策",
+      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590883.pdf"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "8591.T",
+      "company": "オリックス",
+      "title": "オリックス:自己株式の取得状況に関するお知らせ",
+      "source": "TDnet",
+      "category": "資本政策",
+      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590830.pdf"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "2612.T",
+      "company": "かどや",
+      "title": "次のページ",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.kadoya.com/ir/news/page/2/"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "2612.T",
+      "company": "かどや",
+      "title": "最後のページ",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.kadoya.com/ir/news/page/19/"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "2612.T",
+      "company": "かどや",
+      "title": "ブランド 商品カテゴリ 商品カテゴリのメニューを開く 商品カテゴリTOP 純正ごま油 セサミオイル らー油 いりごま・すりごま ねりごま コラボ商品 オンラインショップ 業務用商品 商品カテゴリ 純正ごま油 セサミオイル らー油 いりごま・すりごま ねりごま コラボ商品 オンラインショップ 業務用商品 かどやレシピ かどやレシピのメニューを開く かどやレシピTOP ご飯・パン・粉物 おかず・一品 パスタ・麺類 スープ・汁物 お菓子 おつまみ その他 かどやレシピ ご飯・パン・粉物 おかず・一品 パスタ・麺類 スープ・汁物 お菓子 おつまみ その他 IR情報のメニューを開く IR情報TOP IRライブラリ 決算短信 決算説明会資料 有価証券報告書 財務情報 株式情報 株主総会・定款 株主優待制度 株式に関するご案内 個人投資家向け 電子公告 免責事項 IRライブラリ 決算短信 決算説明会資料 有価証券報告書 財務情報 株式情報 株主総会・定款 株主優待制度 株式に関するご案内 個人投資家向け 電子公告 免責事項 企業情報 企業情報のメニューを開く 企業情報TOP ごあいさつ 企業理念 会社概要・組織図 事業所・アクセス グループ会社情報 ごまの価値創造 歴史 社会貢献活動 数字で見るかどや 企業情報 ごあいさつ 企業理念 会社概要・組織図 事業所・アクセス グループ会社情報 ごまの価値創造 歴史 社会貢献活動 数字で見るかどや 採用情報 採用情報のメニューを開く 新卒採用者向けサイト マイナビ 2026 採用情報 新卒採用者向けサイト マイナビ 2026 JA / EN お問い合わせ HOME IRライブラリ 決算短信 決算説明会資料 有価証券報告書 財務情報 株式情報 株主総会・定款 株主優待制度 株式に関するご案内 個人投資家向け 電子公告 免責事項 株価情報 株価情報はYahoo!ファイナンスにてご確認ください Yahoo!ファイナンスを見る （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ 当社に関する一部報道について （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ 株式会社ITG-Gホールディングスによる公開買付届出書の訂正届出書の提出に伴う「かどや製油株式会社（証券コード：2612）の普通株式に対する公開買付けの開始に関するお知らせ」の変更に関するお知らせ （変更）「株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ 株式会社ITG-Gホールディングスによる公開買付届出書の訂正届出書の提出に伴う 「かどや製油株式会社（証券コード：2612）の普通株式に対する 公開買付けの開始に関するお知らせ」の変更に関するお知らせ （変更）「株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ （変更）「株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ （株）ITG-Gホールディングスによる公開買付届出書の訂正に伴う「かどや製油（株）の普通株式に対する公開買付けの開始に関するお知らせ」の変更について 1 2 3 4 5 TOP ブランド 商品カテゴリ 商品カテゴリのメニューを開く 純正ごま油 セサミオイル らー油 いりごま・すりごま ねりごま コラボ商品 オンラインショップ 業務用商品 かどやレシピ IR情報のメニューを開く IRライブラリ 決算短信 決算説明会資料 有価証券報告書 財務情報 株式情報 株主総会・定款 株主優待制度 株式に関するご案内 個人投資家向け 電子公告 免責事項 企業情報 企業情報のメニューを開く ごあいさつ 企業理念 会社概要・組織図 事業所・アクセス グループ会社情報 ごまの価値創造 歴史 社会貢献活動 数字で見るかどや 採用情報 お問い合わせ かどや 公式SNS プライバシーポリシー クッキーポリシー ソーシャルメディアポリシー カスタマーハラスメント対応方針 Copyright © Kadoya Sesame Mills Inc. All rights reserved. このウェブサイトではサイトの利便性の向上を目的にクッキーを使用します。ブラウザの設定によりクッキーの機能を変更することもできます。 詳細は クッキーポリシー についてをご覧ください。サイトを閲覧いただく際には、クッキーの使用に同意いただく必要があります。 同意する",
+      "source": "公式IR",
+      "category": "決算・業績",
+      "url": "https://www.kadoya.com/"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "2612.T",
+      "company": "かどや",
+      "title": "クッキーポリシー",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.kadoya.com/cookie-policy/"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "2612.T",
+      "company": "かどや",
+      "title": "かどや製油:（変更）「株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
+      "source": "TDnet",
+      "category": "M&A・事業",
+      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591456.pdf"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "2612.T",
+      "company": "かどや",
+      "title": "Yahoo!ファイナンスを見る",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://finance.yahoo.co.jp/quote/2612.T"
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "2612.T",
+      "company": "かどや",
+      "title": "2026.12.03 NEW （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
+      "source": "公式IR",
+      "category": "M&A・事業",
+      "url": "https://www.kadoya.com/ir/news/%ef%bc%88%e5%a4%89%e6%9b%b4%ef%bc%89%e3%80%8c-%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%beitg-g%e3%83%9b%e3%83%bc%e3%83%ab%e3%83%87%e3%82%a3%e3%83%b3%e3%82%b0%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e5%bd%93-6/"
     },
     {
       "date": "2026-12-02",
@@ -100,6 +243,555 @@
       "source": "公式IR",
       "category": "その他",
       "url": "https://www.imuraya-group.com/ir/integrated_report/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "é»å­å ¬å ä¼ç¤¾æ³ç¬¬939æ¡ç¬¬1é ã®è¦å®ã«åºã¥ãå ¬åãæ²è¼ãã¦ããã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/stock/notification.html"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "éè¦ãªãç¥ããä¸è¦§",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/support/important_news.html"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "è²¡åã»æ¥­ç¸¾æ å ± è²¡åç¶æ³ã®ãã¤ã©ã¤ãç­ãæ²è¼ãã¦ããã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/highlight/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ç°å¢ æ°åå¤åã¸ã®å¯¾å¿ãããã¨ã³ãã¤ãæ´»åãªã©äºæ¥­æ´»åãéããç°å¢ã¸ã®åãçµã¿ãªã©ã«ã¤ãã¦ç´¹ä»ãã¦ãã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/company/csr/environment/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "æ¡ç¨æ å ±",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/company/recruit/index_select.html"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "æ ªå¼æ å ± æ ªä¾¡ç¶æ³ãæ ªå¼æ å ±ãæ ªä¸»ç·ä¼ãæ ªä¸»åªå¾ ãæ ªå¼è«¸æç¶ãã«é¢ãã¦æ²è¼ãã¦ããã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/stock/prices.html"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "æ ªä¸»æ§ããã®å£° æ ªä¸»æ§ããã®å£°ãæ²è¼ãã¦ãã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/shareholder/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "å¤æ§ãªäººè²¡ã®æ´»èº å½ç¤¾ã°ã«ã¼ãã®ãã¤ãã¼ã·ãã£æ¹éãå¤æ§ãªäººè²¡ãæ´»èºããè·å ´ç°å¢ã¥ããã«ã¤ãã¦ç´¹ä»ãã¦ãã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/company/csr/work_style_reform/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ååãªãªã¼ã¹ä¸è¦§",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/release/product/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "åç¨®IRè³æ æ±ºç®ç­ä¿¡ã»æä¾¡è¨¼å¸å ±åæ¸ãªã©ãåIRè³æãæ²è¼ãã¦ããã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/financial/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "åäººæè³å®¶ã®çæ§ã¸ â»2025å¹´æ ªä¸»åªå¾ åä¾",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/personal/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "å è²¬äºé",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/etc/disclaimer.html"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ä¼ç¤¾æ å ±",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/company/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ä¼æ¥­ã»IRãªãªã¼ã¹ä¸è¦§",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/release/ir/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "äººæ¨©ã®å°é å½ç¤¾ã°ã«ã¼ãã®äººæ¨©æ¹éã¨äººæ¨©ä¿è­·ã®ä»çµã¿ãåãçµã¿ã«ã¤ãã¦ç´¹ä»ãã¦ãã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/company/csr/human-rights-dd/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "äºæ¥­ç­ã®ãªã¹ã¯ å½ç¤¾ã®äºæ¥­ç­ã®ãªã¹ã¯ãæ²è¼ãã¦ãã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/risk/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ä¸­é·æçµå¶æ¦ç¥ 2024å¹´5æã«çºè¡¨ãããå½ç¤¾ã®ä¸­é·æçµå¶æ¦ç¥2030ãæ²è¼ãã¦ããã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/plan/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ãããã¡ãã»ã¼ã¸ å½ç¤¾ä»£è¡¨åç· å½¹ç¤¾é·ã®ã¡ãã»ã¼ã¸ãæ²è¼ãã¦ããã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/topmessage/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ã¿ã«ã©ããã¼ã®ç´¹ä» ã¿ã«ã©ããã¼ã®ç´¹ä»ãæ²è¼ãã¦ããã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/personal/overview.html"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ãµãã©ã¤ãã§ã¼ã³ å½ç¤¾ã°ã«ã¼ãè£½åã®è£½é éç¨ã«ãããæç¶å¯è½ãªèª¿éã®å®ç¾ã«åããåãçµã¿ã«ã¤ãã¦ç´¹ä»ãã¦ãã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/company/csr/supply_chain/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ã³ã¼ãã¬ã¼ãã»ã¬ããã³ã¹ ã³ã¼ãã¬ã¼ãã»ã¬ããã³ã¹ä½å¶ãåç· å½¹é¸ä»»çç±ã»å ±é ¬ãäºæ¥­ç¶ç¶è¨ç»ï¼BCPï¼ãªã©ã«ã¤ãã¦æ²è¼ãã¦ãã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/company/csr/organizational_governance/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ã¤ãã³ã æ ªä¸»æ§åãã¤ãã³ããæ©é¢æè³å®¶åãã¤ãã³ãã«ã¤ãã¦ãæ²è¼ãã¦ããã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/news/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ã¢ãã¡ãã·ã³ã«ãªãªã³ ãã¬ããºã2026å¹´12æ11æ¥ï¼éï¼ããé ä¿¡",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/product_release/pdf/p261202.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ãè¨æ­£æä¾¡è¨¼å¸å ±åæ¸ç­ã®æåºããã³éå¹´åº¦æ±ºç®ç­ä¿¡ç­ã®è¨æ­£ã«é¢ãããç¥ããã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/release/pdf/i140808_09.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "IRããªã·ã¼ å½ç¤¾ã®IRããªã·ã¼ï¼IRæ å ±éç¤ºæ¹éï¼ãæ²è¼ãã¦ãã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/etc/policy.html"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "IRãµã¤ãããã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/etc/irsitemap/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "IRãµã¤ãã®ä½¿ãæ¹",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/etc/usage.html"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "IRã«ã¬ã³ãã¼ å¹´éã®ã¹ã±ã¸ã¥ã¼ã«ãæ²è¼ãã¦ããã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/etc/calendar.html"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "GRIã¹ã¿ã³ãã¼ãå¯¾ç §è¡¨ èª­è æ§ã®å©ä¾¿æ§ã®è¦³ç¹ãããGRIã¹ã¿ã³ãã¼ãã®é ç®ã«é¢é£ããæ å ±ãåèã¨ãã¦è¨è¼ãã¦ãã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/company/csr/gri.html"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "FAQ/IRçªå£ ãããããè³ªåãæ²è¼ãã¦ããã¾ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/ir/etc/faq.html"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ESGãã¼ã¿ ç°å¢ã»ç¤¾ä¼ã»ã¬ããã³ã¹ã«é¢ããå®ç¸¾ãã¼ã¿ã§ãã",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/company/csr/esgdata.html"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "配当金情報",
+      "source": "公式IR",
+      "category": "配当",
+      "url": "https://www.ccbj-holdings.com/ir/stockholder/dividend.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "財務ハイライト",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/library/data.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "source": "公式IR",
+      "category": "資本政策",
+      "url": "https://www.ccbj-holdings.com/pdf/news/1924.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "source": "公式IR",
+      "category": "資本政策",
+      "url": "https://www.ccbj-holdings.com/pdf/news/1899.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "自己株式の取得状況および取得終了ならびに自己株式の消却に関するお知らせ",
+      "source": "公式IR",
+      "category": "資本政策",
+      "url": "https://www.ccbj-holdings.com/pdf/news/1908.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "統合報告書",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/library/annual.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "社長メッセージ 2024年12月期 通期決算発表について (動画) 社長メッセージ IR最新資料BOX 最新資料一括ダウンロード 【IR資料セット】（ZIP形式/） 必要としない項目はチェックを外してください。 決算短信（ZIP形式/565 KB） 決算説明会資料（ZIP形式/2.6 MB） 有価証券報告書（ZIP形式/7.2 MB） 統合報告書（ZIP形式/6.4 MB） 2026年から2030年までの中期経営計画はこちらをご覧ください。 Dow Jones Best-in-Class Asia Pacific Index 自己株式の取得状況に関するお知らせ 自己株式の取得状況および取得終了ならびに自己株式の消却に関するお知らせ 2026年12月期 第３四半期決算短信〔ＩＦＲＳ〕（連結） 自己株式の取得状況に関するお知らせ IRライブラリー 決算短信 決算説明会資料 有価証券報告書等 中期経営計画 「Vision 2030」 株主のみなさまへ 統合報告書 財務ハイライト IRカレンダー 株主・株式関連情報 株主総会 配当金情報 株主優待制度 株価情報 株式の状況 株式に関するお手続き 格付・社債情報 個人投資家のみなさまへ コカ･コーラ ボトラーズジャパンホールディングスの特徴・強み 個人投資家向け資料・イベント コーポレート・ガバナンス ディスクロージャーポリシー アナリストカバレッジ SRIインデックスへの組み入れ状況 IRニュースメール配信",
+      "source": "公式IR",
+      "category": "決算・業績",
+      "url": "https://www.ccbj-holdings.com/ir/stockholder/stockquote.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "社長メッセージ 2024年12月期 通期決算発表について (動画) 社長メッセージ IR最新資料BOX 最新資料一括ダウンロード 【IR資料セット】（ZIP形式/） 必要としない項目はチェックを外してください。 決算短信（ZIP形式/565 KB） 決算説明会資料（ZIP形式/2.6 MB） 有価証券報告書（ZIP形式/7.2 MB） 統合報告書（ZIP形式/6.4 MB） 2026年から2030年までの中期経営計画はこちらをご覧ください。 Dow Jones Best-in-Class Asia Pacific Index 自己株式の取得状況に関するお知らせ 自己株式の取得状況および取得終了ならびに自己株式の消却に関するお知らせ 2026年12月期 第３四半期決算短信〔ＩＦＲＳ〕（連結） 自己株式の取得状況に関するお知らせ IRライブラリー 決算短信 決算説明会資料 有価証券報告書等 中期経営計画 「Vision 2030」 株主のみなさまへ 統合報告書 財務ハイライト IRカレンダー 株主・株式関連情報 株主総会 配当金情報 株主優待制度 株価情報 株式の状況 株式に関するお手続き 格付・社債情報 個人投資家のみなさまへ コカ･コーラ ボトラーズジャパンホールディングスの特徴・強み 個人投資家向け資料・イベント コーポレート・ガバナンス ディスクロージャーポリシー アナリストカバレッジ SRIインデックスへの組み入れ状況 IRニュースメール配信",
+      "source": "公式IR",
+      "category": "決算・業績",
+      "url": "https://www.ccbj-holdings.com/ir/library/vision2030.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "社長メッセージ 2024年12月期 通期決算発表について (動画) 社長メッセージ IR最新資料BOX 最新資料一括ダウンロード 【IR資料セット】（ZIP形式/） 必要としない項目はチェックを外してください。 決算短信（ZIP形式/565 KB） 決算説明会資料（ZIP形式/2.6 MB） 有価証券報告書（ZIP形式/7.2 MB） 統合報告書（ZIP形式/6.4 MB） 2026年から2030年までの中期経営計画はこちらをご覧ください。 Dow Jones Best-in-Class Asia Pacific Index 自己株式の取得状況に関するお知らせ 自己株式の取得状況および取得終了ならびに自己株式の消却に関するお知らせ 2026年12月期 第３四半期決算短信〔ＩＦＲＳ〕（連結） 自己株式の取得状況に関するお知らせ IRライブラリー 決算短信 決算説明会資料 有価証券報告書等 中期経営計画 「Vision 2030」 株主のみなさまへ 統合報告書 財務ハイライト IRカレンダー 株主・株式関連情報 株主総会 配当金情報 株主優待制度 株価情報 株式の状況 株式に関するお手続き 格付・社債情報 個人投資家のみなさまへ コカ･コーラ ボトラーズジャパンホールディングスの特徴・強み 個人投資家向け資料・イベント コーポレート・ガバナンス ディスクロージャーポリシー アナリストカバレッジ SRIインデックスへの組み入れ状況 IRニュースメール配信",
+      "source": "公式IR",
+      "category": "決算・業績",
+      "url": "https://www.ccbj-holdings.com/ir/library/earning.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "社長メッセージ 2024年12月期 通期決算発表について (動画) 社長メッセージ IR最新資料BOX 最新資料一括ダウンロード 【IR資料セット】（ZIP形式/） 必要としない項目はチェックを外してください。 決算短信（ZIP形式/565 KB） 決算説明会資料（ZIP形式/2.6 MB） 有価証券報告書（ZIP形式/7.2 MB） 統合報告書（ZIP形式/6.4 MB） 2026年から2030年までの中期経営計画はこちらをご覧ください。 Dow Jones Best-in-Class Asia Pacific Index 自己株式の取得状況に関するお知らせ 自己株式の取得状況および取得終了ならびに自己株式の消却に関するお知らせ 2026年12月期 第３四半期決算短信〔ＩＦＲＳ〕（連結） 自己株式の取得状況に関するお知らせ IRライブラリー 決算短信 決算説明会資料 有価証券報告書等 中期経営計画 「Vision 2030」 株主のみなさまへ 統合報告書 財務ハイライト IRカレンダー 株主・株式関連情報 株主総会 配当金情報 株主優待制度 株価情報 株式の状況 株式に関するお手続き 格付・社債情報 個人投資家のみなさまへ コカ･コーラ ボトラーズジャパンホールディングスの特徴・強み 個人投資家向け資料・イベント コーポレート・ガバナンス ディスクロージャーポリシー アナリストカバレッジ SRIインデックスへの組み入れ状況 IRニュースメール配信",
+      "source": "公式IR",
+      "category": "決算・業績",
+      "url": "https://www.ccbj-holdings.com/ir/stockholder/meeting.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "決算説明会資料",
+      "source": "公式IR",
+      "category": "決算・業績",
+      "url": "https://www.ccbj-holdings.com/ir/library/presentation.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "格付・社債情報",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/stockholder/rating.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "株式の状況",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/stockholder/situation.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "株式に関するお手続き",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/stockholder/procedure.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "株主優待制度",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/stockholder/preferential.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "株主・株式関連情報",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/stockholder/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "株主のみなさまへ",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/library/business.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "有価証券報告書等",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/library/securities.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "個人投資家向け資料・イベント",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/investors/event.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "個人投資家のみなさまへ",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/investors/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "ディスクロージャーポリシー",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/policy/disclosure.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "コーポレート・ガバナンス",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/corporate/governance/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "コカ･コーラ ボトラーズジャパンホールディングスの特徴・強み",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/investors/ccbji.php"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "アナリストカバレッジ",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/analystcoverage/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "IRライブラリー",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/library/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "IRニュースメール配信",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/newsmail/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "IRカレンダー",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbj-holdings.com/ir/calendar/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "Dow Jones Best-in-Class Asia Pacific Index",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.ccbji.co.jp/csv/evaluation/"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2579.T",
+      "company": "コカコーラ",
+      "title": "2026年12月期 第３四半期決算短信〔ＩＦＲＳ〕（連結）",
+      "source": "公式IR",
+      "category": "決算・業績",
+      "url": "https://www.ccbj-holdings.com/pdf/news/1906.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "2612.T",
+      "company": "かどや",
+      "title": "2026.12.02 NEW 当社に関する一部報道について",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.kadoya.com/ir/news/%e5%bd%93%e7%a4%be%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e4%b8%80%e9%83%a8%e5%a0%b1%e9%81%93%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
     },
     {
       "date": "2026-12-01",
@@ -195,15 +887,6 @@
       "date": "2026-12-01",
       "ticker": "2897.T",
       "company": "日清食品",
-      "title": "æ¥æ¸ é£åã°ã«ã¼ãã®ãã¬ã¹ãªãªã¼ã¹",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.nissin.com/jp/news/pressrelease/"
-    },
-    {
-      "date": "2026-12-01",
-      "ticker": "2897.T",
-      "company": "日清食品",
       "title": "ä¼ç¤¾äººäºã«ã¤ãã¦",
       "source": "公式IR",
       "category": "その他",
@@ -244,6 +927,15 @@
       "source": "TDnet",
       "category": "資本政策",
       "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588316.pdf"
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "2816.T",
+      "company": "ダイショー",
+      "title": "IR資料 第61期 中間株主通信 （ 2,584KB ）",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.daisho.co.jp/dw/wp-content/uploads/2026/12/第61期-中間株主通信.pdf"
     },
     {
       "date": "2026-12-01",
@@ -339,280 +1031,10 @@
       "date": "2026-11-30",
       "ticker": "7867.T",
       "company": "タカラトミー",
-      "title": "é»å­å ¬å ä¼ç¤¾æ³ç¬¬939æ¡ç¬¬1é ã®è¦å®ã«åºã¥ãå ¬åãæ²è¼ãã¦ããã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/stock/notification.html"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "éè¦ãªãç¥ããä¸è¦§",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/support/important_news.html"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "è²¡åã»æ¥­ç¸¾æ å ± è²¡åç¶æ³ã®ãã¤ã©ã¤ãç­ãæ²è¼ãã¦ããã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/highlight/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "ç°å¢ æ°åå¤åã¸ã®å¯¾å¿ãããã¨ã³ãã¤ãæ´»åãªã©äºæ¥­æ´»åãéããç°å¢ã¸ã®åãçµã¿ãªã©ã«ã¤ãã¦ç´¹ä»ãã¦ãã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/company/csr/environment/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "æ¡ç¨æ å ±",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/company/recruit/index_select.html"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "æ ªå¼æ å ± æ ªä¾¡ç¶æ³ãæ ªå¼æ å ±ãæ ªä¸»ç·ä¼ãæ ªä¸»åªå¾ ãæ ªå¼è«¸æç¶ãã«é¢ãã¦æ²è¼ãã¦ããã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/stock/prices.html"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "æ ªä¸»æ§ããã®å£° æ ªä¸»æ§ããã®å£°ãæ²è¼ãã¦ãã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/shareholder/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "å¤æ§ãªäººè²¡ã®æ´»èº å½ç¤¾ã°ã«ã¼ãã®ãã¤ãã¼ã·ãã£æ¹éãå¤æ§ãªäººè²¡ãæ´»èºããè·å ´ç°å¢ã¥ããã«ã¤ãã¦ç´¹ä»ãã¦ãã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/company/csr/work_style_reform/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "ååãªãªã¼ã¹ä¸è¦§",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/release/product/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "åç¨®IRè³æ æ±ºç®ç­ä¿¡ã»æä¾¡è¨¼å¸å ±åæ¸ãªã©ãåIRè³æãæ²è¼ãã¦ããã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/financial/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "åäººæè³å®¶ã®çæ§ã¸ â»2025å¹´æ ªä¸»åªå¾ åä¾",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/personal/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "å è²¬äºé",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/etc/disclaimer.html"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "ä¼ç¤¾æ å ±",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/company/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "ä¼æ¥­ã»IRãªãªã¼ã¹ä¸è¦§",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/release/ir/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "äººæ¨©ã®å°é å½ç¤¾ã°ã«ã¼ãã®äººæ¨©æ¹éã¨äººæ¨©ä¿è­·ã®ä»çµã¿ãåãçµã¿ã«ã¤ãã¦ç´¹ä»ãã¦ãã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/company/csr/human-rights-dd/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "äºæ¥­ç­ã®ãªã¹ã¯ å½ç¤¾ã®äºæ¥­ç­ã®ãªã¹ã¯ãæ²è¼ãã¦ãã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/risk/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "ä¸­é·æçµå¶æ¦ç¥ 2024å¹´5æã«çºè¡¨ãããå½ç¤¾ã®ä¸­é·æçµå¶æ¦ç¥2030ãæ²è¼ãã¦ããã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/plan/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "ãããã¡ãã»ã¼ã¸ å½ç¤¾ä»£è¡¨åç· å½¹ç¤¾é·ã®ã¡ãã»ã¼ã¸ãæ²è¼ãã¦ããã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/topmessage/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
       "title": "ã¿ã«ã©ããã¼ã°ã«ã¼ãããKPOPã¬ã¼ã«ãº! ãã¼ã¢ã³ã»ãã³ã¿ã¼ãºãããã¤ãã«ãã´ãªã¼ã«ãããã°ã­ã¼ãã«ã©ã¤ã»ã³ã¹æ¨©ãåå¾",
       "source": "公式IR",
       "category": "その他",
       "url": "https://www.takaratomy.co.jp/product_release/pdf/p261130.pdf"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "ã¿ã«ã©ããã¼ã®ç´¹ä» ã¿ã«ã©ããã¼ã®ç´¹ä»ãæ²è¼ãã¦ããã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/personal/overview.html"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "ãµãã©ã¤ãã§ã¼ã³ å½ç¤¾ã°ã«ã¼ãè£½åã®è£½é éç¨ã«ãããæç¶å¯è½ãªèª¿éã®å®ç¾ã«åããåãçµã¿ã«ã¤ãã¦ç´¹ä»ãã¦ãã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/company/csr/supply_chain/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "ã³ã¼ãã¬ã¼ãã»ã¬ããã³ã¹ ã³ã¼ãã¬ã¼ãã»ã¬ããã³ã¹ä½å¶ãåç· å½¹é¸ä»»çç±ã»å ±é ¬ãäºæ¥­ç¶ç¶è¨ç»ï¼BCPï¼ãªã©ã«ã¤ãã¦æ²è¼ãã¦ãã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/company/csr/organizational_governance/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "ã¤ãã³ã æ ªä¸»æ§åãã¤ãã³ããæ©é¢æè³å®¶åãã¤ãã³ãã«ã¤ãã¦ãæ²è¼ãã¦ããã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/news/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "ãè¨æ­£æä¾¡è¨¼å¸å ±åæ¸ç­ã®æåºããã³éå¹´åº¦æ±ºç®ç­ä¿¡ç­ã®è¨æ­£ã«é¢ãããç¥ããã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/release/pdf/i140808_09.pdf"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "IRããªã·ã¼ å½ç¤¾ã®IRããªã·ã¼ï¼IRæ å ±éç¤ºæ¹éï¼ãæ²è¼ãã¦ãã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/etc/policy.html"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "IRãµã¤ãããã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/etc/irsitemap/"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "IRãµã¤ãã®ä½¿ãæ¹",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/etc/usage.html"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "IRã«ã¬ã³ãã¼ å¹´éã®ã¹ã±ã¸ã¥ã¼ã«ãæ²è¼ãã¦ããã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/etc/calendar.html"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "GRIã¹ã¿ã³ãã¼ãå¯¾ç §è¡¨ èª­è æ§ã®å©ä¾¿æ§ã®è¦³ç¹ãããGRIã¹ã¿ã³ãã¼ãã®é ç®ã«é¢é£ããæ å ±ãåèã¨ãã¦è¨è¼ãã¦ãã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/company/csr/gri.html"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "FAQ/IRçªå£ ãããããè³ªåãæ²è¼ãã¦ããã¾ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/ir/etc/faq.html"
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "ESGãã¼ã¿ ç°å¢ã»ç¤¾ä¼ã»ã¬ããã³ã¹ã«é¢ããå®ç¸¾ãã¼ã¿ã§ãã",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/company/csr/esgdata.html"
     },
     {
       "date": "2026-11-30",
@@ -1005,42 +1427,6 @@
       "date": "2026-11-26",
       "ticker": "2612.T",
       "company": "かどや",
-      "title": "次のページ",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.kadoya.com/ir/news/page/2/"
-    },
-    {
-      "date": "2026-11-26",
-      "ticker": "2612.T",
-      "company": "かどや",
-      "title": "最後のページ",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.kadoya.com/ir/news/page/19/"
-    },
-    {
-      "date": "2026-11-26",
-      "ticker": "2612.T",
-      "company": "かどや",
-      "title": "ブランド 商品カテゴリ 商品カテゴリのメニューを開く 商品カテゴリTOP 純正ごま油 セサミオイル らー油 いりごま・すりごま ねりごま コラボ商品 オンラインショップ 業務用商品 商品カテゴリ 純正ごま油 セサミオイル らー油 いりごま・すりごま ねりごま コラボ商品 オンラインショップ 業務用商品 かどやレシピ かどやレシピのメニューを開く かどやレシピTOP ご飯・パン・粉物 おかず・一品 パスタ・麺類 スープ・汁物 お菓子 おつまみ その他 かどやレシピ ご飯・パン・粉物 おかず・一品 パスタ・麺類 スープ・汁物 お菓子 おつまみ その他 IR情報のメニューを開く IR情報TOP IRライブラリ 決算短信 決算説明会資料 有価証券報告書 財務情報 株式情報 株主総会・定款 株主優待制度 株式に関するご案内 個人投資家向け 電子公告 免責事項 IRライブラリ 決算短信 決算説明会資料 有価証券報告書 財務情報 株式情報 株主総会・定款 株主優待制度 株式に関するご案内 個人投資家向け 電子公告 免責事項 企業情報 企業情報のメニューを開く 企業情報TOP ごあいさつ 企業理念 会社概要・組織図 事業所・アクセス グループ会社情報 ごまの価値創造 歴史 社会貢献活動 数字で見るかどや 企業情報 ごあいさつ 企業理念 会社概要・組織図 事業所・アクセス グループ会社情報 ごまの価値創造 歴史 社会貢献活動 数字で見るかどや 採用情報 採用情報のメニューを開く 新卒採用者向けサイト マイナビ 2026 採用情報 新卒採用者向けサイト マイナビ 2026 JA / EN お問い合わせ HOME IRライブラリ 決算短信 決算説明会資料 有価証券報告書 財務情報 株式情報 株主総会・定款 株主優待制度 株式に関するご案内 個人投資家向け 電子公告 免責事項 株価情報 株価情報はYahoo!ファイナンスにてご確認ください Yahoo!ファイナンスを見る （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ 株式会社ITG-Gホールディングスによる公開買付届出書の訂正届出書の提出に伴う「かどや製油株式会社（証券コード：2612）の普通株式に対する公開買付けの開始に関するお知らせ」の変更に関するお知らせ （変更）「株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ 株式会社ITG-Gホールディングスによる公開買付届出書の訂正届出書の提出に伴う 「かどや製油株式会社（証券コード：2612）の普通株式に対する 公開買付けの開始に関するお知らせ」の変更に関するお知らせ （変更）「株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ （変更）「株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ （株）ITG-Gホールディングスによる公開買付届出書の訂正に伴う「かどや製油（株）の普通株式に対する公開買付けの開始に関するお知らせ」の変更について （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ （訂正）「株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部訂正に関するお知らせ 1 2 3 4 5 TOP ブランド 商品カテゴリ 商品カテゴリのメニューを開く 純正ごま油 セサミオイル らー油 いりごま・すりごま ねりごま コラボ商品 オンラインショップ 業務用商品 かどやレシピ IR情報のメニューを開く IRライブラリ 決算短信 決算説明会資料 有価証券報告書 財務情報 株式情報 株主総会・定款 株主優待制度 株式に関するご案内 個人投資家向け 電子公告 免責事項 企業情報 企業情報のメニューを開く ごあいさつ 企業理念 会社概要・組織図 事業所・アクセス グループ会社情報 ごまの価値創造 歴史 社会貢献活動 数字で見るかどや 採用情報 お問い合わせ かどや 公式SNS プライバシーポリシー クッキーポリシー ソーシャルメディアポリシー カスタマーハラスメント対応方針 Copyright © Kadoya Sesame Mills Inc. All rights reserved. このウェブサイトではサイトの利便性の向上を目的にクッキーを使用します。ブラウザの設定によりクッキーの機能を変更することもできます。 詳細は クッキーポリシー についてをご覧ください。サイトを閲覧いただく際には、クッキーの使用に同意いただく必要があります。 同意する",
-      "source": "公式IR",
-      "category": "決算・業績",
-      "url": "https://www.kadoya.com/"
-    },
-    {
-      "date": "2026-11-26",
-      "ticker": "2612.T",
-      "company": "かどや",
-      "title": "クッキーポリシー",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.kadoya.com/cookie-policy/"
-    },
-    {
-      "date": "2026-11-26",
-      "ticker": "2612.T",
-      "company": "かどや",
       "title": "かどや製油:（株）ITG-Gホールディングスによる公開買付届出書の訂正に伴う「かどや製油（株）の普通株式に対する公開買付けの開始に関するお知らせ」の変更について",
       "source": "TDnet",
       "category": "M&A・事業",
@@ -1059,15 +1445,6 @@
       "date": "2026-11-26",
       "ticker": "2612.T",
       "company": "かどや",
-      "title": "Yahoo!ファイナンスを見る",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://finance.yahoo.co.jp/quote/2612.T"
-    },
-    {
-      "date": "2026-11-26",
-      "ticker": "2612.T",
-      "company": "かどや",
       "title": "2026.11.26 NEW （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
       "source": "公式IR",
       "category": "M&A・事業",
@@ -1081,78 +1458,6 @@
       "source": "公式IR",
       "category": "M&A・事業",
       "url": "https://www.kadoya.com/ir/news/%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%beitg-g%e3%83%9b%e3%83%bc%e3%83%ab%e3%83%87%e3%82%a3%e3%83%b3%e3%82%b0%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e5%85%ac%e9%96%8b%e8%b2%b7%e4%bb%98%e5%b1%8a%e5%87%ba-2/"
-    },
-    {
-      "date": "2026-11-25",
-      "ticker": "1379.T",
-      "company": "ホクト",
-      "title": "自己株式立会外買付取引（ＴｏＳＴＮｅＴ－３）による自己株式の買付けに関するお知らせ",
-      "source": "公式IR",
-      "category": "資本政策",
-      "url": "https://ssl4.eir-parts.net/doc/1379/tdnet/2922147/00.pdf"
-    },
-    {
-      "date": "2026-11-25",
-      "ticker": "1379.T",
-      "company": "ホクト",
-      "title": "ホクト:自己株式立会外買付取引（ＴｏＳＴＮｅＴ－３）による自己株式の買付けに関するお知らせ",
-      "source": "TDnet",
-      "category": "資本政策",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261125586160.pdf"
-    },
-    {
-      "date": "2026-11-25",
-      "ticker": "7867.T",
-      "company": "タカラトミー",
-      "title": "ã¿ã«ã©ããã¼ã°ã«ã¼ã2026å¹´æ³¨ç®ã®ããã¡ããç´¹ä»",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.takaratomy.co.jp/product_release/pdf/p261125.pdf"
-    },
-    {
-      "date": "2026-11-25",
-      "ticker": "6200.T",
-      "company": "インソース",
-      "title": "～LMS「Leaf（リーフ）」アクティブユーザー数550万人突破記念～ eラーニングを手軽に始める「Leafスタートプラン10」期間限定販売開始のお知らせ",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.insource.co.jp/gaiyo/news26112501.html"
-    },
-    {
-      "date": "2026-11-25",
-      "ticker": "6200.T",
-      "company": "インソース",
-      "title": "第２４回定時株主総会開催のお知らせ",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.insource.co.jp/gaiyo/news26112503.html"
-    },
-    {
-      "date": "2026-11-25",
-      "ticker": "6200.T",
-      "company": "インソース",
-      "title": "企業価値向上セミナー「パーパス経営と社員の自分ごと化」を１月開催 ～近畿大学特任講師が企業事例を交え実践的に解説、参加無料",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.insource.co.jp/gaiyo/news26112502.html"
-    },
-    {
-      "date": "2026-11-25",
-      "ticker": "2612.T",
-      "company": "かどや",
-      "title": "かどや製油:（変更）「株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
-      "source": "TDnet",
-      "category": "M&A・事業",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261125586355.pdf"
-    },
-    {
-      "date": "2026-11-25",
-      "ticker": "2612.T",
-      "company": "かどや",
-      "title": "2026.11.25 NEW （変更）「株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
-      "source": "公式IR",
-      "category": "M&A・事業",
-      "url": "https://www.kadoya.com/ir/news/%ef%bc%88%e5%a4%89%e6%9b%b4%ef%bc%89%e3%80%8c%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%beitg-g%e3%83%9b%e3%83%bc%e3%83%ab%e3%83%87%e3%82%a3%e3%83%b3%e3%82%b0%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e5%bd%93-3/"
     }
   ]
 }
