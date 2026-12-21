@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-18T23:14:33+09:00",
+  "updated_at": "2026-12-22T02:04:24+09:00",
   "period_days": 7,
   "tdnet_provider": "Yanoshin TDnet WEB-API（非公式）",
-  "official_sources_checked": 55,
+  "official_sources_checked": 54,
   "official_sources_failed": [
     "9347.T",
+    "1379.T",
     "1928.T",
     "8227.T",
     "6902.T",
@@ -39,6 +40,15 @@
       "url": "https://www.tel.co.jp/ir/calendar/index.html"
     },
     {
+      "date": "2027-02-05",
+      "ticker": "8035.T",
+      "company": "東京エレクトロン",
+      "title": "2027年3月期第3四半期決算発表 (予定)",
+      "source": "公式IR",
+      "category": "決算・業績",
+      "url": "https://www.tel.co.jp/ir/library/report/fy2027-q3.html"
+    },
+    {
       "date": "2027-01-13",
       "ticker": "3922.T",
       "company": "PRTIMES",
@@ -55,6 +65,51 @@
       "source": "公式IR",
       "category": "その他",
       "url": "https://prtimes.co.jp/ir/calendar.html"
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "9861.T",
+      "company": "吉野家",
+      "title": "Trade Excellence Award from the U.S. Department of Agriculture",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://contents.xj-storage.jp/xcontents/AS08813/24a71318/cfe6/4759/bc7b/251dfedd6f2d/20261221114738890s.pdf"
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ééãããããçã¾ãããªãªã¸ãã«TVã¢ãã¡ãã¦ã¤ããã¼ï¼meet with ééããããæ°ååç»å ´ãããã¡ããããªã³ããã§ãã­ãã¤ãå ¨10ç¨®ã12æ21æ¥(æ)10æçºå£²ãã¿ã«ã©ããã¼ã¢ã¼ã«ã§ã¯ã¢ã¯ãªã«ã¹ã¿ã³ããééæ¨¡åãã£ã®ã¥ã¢ç­éå®ååå±é",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/group_release/pdf/g261221.pdf"
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "7867.T",
+      "company": "タカラトミー",
+      "title": "ã°ã«ã¼ãä¼ç¤¾ãªãªã¼ã¹ä¸è¦§",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.takaratomy.co.jp/release/group/"
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "2503.T",
+      "company": "キリン",
+      "title": "キリンＨＤ:当社子会社（株式会社ファンケル）における不正アクセスに関するお知らせ",
+      "source": "TDnet",
+      "category": "M&A・事業",
+      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261221500380.pdf"
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "6200.T",
+      "company": "インソース",
+      "title": "福岡県職員研修業務の委託先候補者に選定されました",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.insource.co.jp/gaiyo/news26122101.html"
     },
     {
       "date": "2026-12-18",
@@ -132,7 +187,7 @@
       "date": "2026-12-18",
       "ticker": "6200.T",
       "company": "インソース",
-      "title": "冬の自己研鑽キャンペーンに生成AI研修９講座を追加、1名9,800円でご提供 ～半日研修を中心に、12月14日から26日程を特別価格で開催",
+      "title": "冬の自己研鑽キャンペーンに生成AI研修９講座を追加、1名9,800円でご提供 ～半日研修を中心に、12月24日から26日程を特別価格で開催",
       "source": "公式IR",
       "category": "その他",
       "url": "https://www.insource.co.jp/gaiyo/news26121801.html"
@@ -415,69 +470,6 @@
       "source": "TDnet",
       "category": "その他",
       "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261215597120.pdf"
-    },
-    {
-      "date": "2026-12-14",
-      "ticker": "4923.T",
-      "company": "コタ",
-      "title": "2027年3月期 中間期 決算説明会の資料を公開しました",
-      "source": "公式IR",
-      "category": "決算・業績",
-      "url": "https://ssl4.eir-parts.net/doc/4923/ir_material_for_fiscal_ym4/222351/00.pdf"
-    },
-    {
-      "date": "2026-12-14",
-      "ticker": "8591.T",
-      "company": "オリックス",
-      "title": "オリックス:執行役員制度の導入ならびに役員人事および機構改革に関するお知らせ",
-      "source": "TDnet",
-      "category": "人事・組織",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261214595799.pdf"
-    },
-    {
-      "date": "2026-12-14",
-      "ticker": "6200.T",
-      "company": "インソース",
-      "title": "株主優待制度の実施に関するお知らせ",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.insource.co.jp/gaiyo/news26121502.html"
-    },
-    {
-      "date": "2026-12-14",
-      "ticker": "6200.T",
-      "company": "インソース",
-      "title": "中間配当の導入並びに配当予想の修正に関するお知らせ",
-      "source": "公式IR",
-      "category": "配当",
-      "url": "https://www.insource.co.jp/gaiyo/news26121501.html"
-    },
-    {
-      "date": "2026-12-14",
-      "ticker": "6200.T",
-      "company": "インソース",
-      "title": "インソース:株主優待制度の実施に関するお知らせ",
-      "source": "TDnet",
-      "category": "その他",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261214596392.pdf"
-    },
-    {
-      "date": "2026-12-14",
-      "ticker": "6200.T",
-      "company": "インソース",
-      "title": "インソース:中間配当の導入並びに配当予想の修正に関するお知らせ",
-      "source": "TDnet",
-      "category": "配当",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261214596390.pdf"
-    },
-    {
-      "date": "2026-12-11",
-      "ticker": "7972.T",
-      "company": "イトーキ",
-      "title": "イトーキ:格付維持に関するお知らせ",
-      "source": "TDnet",
-      "category": "その他",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261211594923.pdf"
     }
   ]
 }
