@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-24T00:05:11+09:00",
+  "updated_at": "2026-12-25T00:00:20+09:00",
   "period_days": 7,
   "tdnet_provider": "Yanoshin TDnet WEB-API（非公式）",
-  "official_sources_checked": 55,
+  "official_sources_checked": 56,
   "official_sources_failed": [
-    "3543.T",
-    "6586.T",
+    "1928.T",
     "8227.T",
     "6902.T",
     "3046.T"
@@ -73,6 +72,132 @@
       "source": "公式IR",
       "category": "その他",
       "url": "https://prtimes.co.jp/ir/calendar.html"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "8035.T",
+      "company": "東京エレクトロン",
+      "title": "東京エレクトロンと高エネルギー加速器研究機構、自由電子レーザーを活用した研究基盤と半導体製造分野への応用に向けた覚書を締結",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.tel.co.jp/news/topics/2026/20261224_001.html"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "8035.T",
+      "company": "東京エレクトロン",
+      "title": "最新決算報告",
+      "source": "公式IR",
+      "category": "決算・業績",
+      "url": "https://www.tel.co.jp/ir/library/report/index.html"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "8035.T",
+      "company": "東京エレクトロン",
+      "title": "外部からの評価",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.tel.co.jp/sustainability/review/index.html"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "8035.T",
+      "company": "東京エレクトロン",
+      "title": "個人投資家の皆さまへ",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.tel.co.jp/ir/personal/index.html"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "8035.T",
+      "company": "東京エレクトロン",
+      "title": "中期経営計画 / IR Day",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.tel.co.jp/ir/policy/mplan/index.html"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "8035.T",
+      "company": "東京エレクトロン",
+      "title": "よくあるご質問",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.tel.co.jp/ir/faq/index.html"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "8035.T",
+      "company": "東京エレクトロン",
+      "title": "IR資料室",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.tel.co.jp/ir/library/index.html"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "8035.T",
+      "company": "東京エレクトロン",
+      "title": "IRニュース",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.tel.co.jp/news/ir/index.html"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "8035.T",
+      "company": "東京エレクトロン",
+      "title": "IRサイトご利用上の ご留意点",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.tel.co.jp/ir/notice/index.html"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "8035.T",
+      "company": "東京エレクトロン",
+      "title": "IRお問い合わせ",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.tel.co.jp/ir/request/index.html"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "9470.T",
+      "company": "学研HD",
+      "title": "2026年12月24日 有価証券報告書-第81期(2025/10/01-2026/09/30) （1,422KB）",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.gakken.co.jp/ja/ir/news/auto_20261224143100_S100ZQIX/pdfFile.pdf"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "9470.T",
+      "company": "学研HD",
+      "title": "2026年12月24日 内部統制報告書-第81期(2025年10月1日-2026年9月30日)",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.gakken.co.jp/ja/ir/library/report.html"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "3612.T",
+      "company": "ワールド",
+      "title": "ワールド:臨時株主総会の決議結果に関するお知らせ",
+      "source": "TDnet",
+      "category": "その他",
+      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261224502469.pdf"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "8227.T",
+      "company": "しまむら",
+      "title": "しまむら:2027年２月期 第３四半期決算短信〔日本基準〕（連結）",
+      "source": "TDnet",
+      "category": "決算・業績",
+      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261223501524.pdf"
     },
     {
       "date": "2026-12-23",
