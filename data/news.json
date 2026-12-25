@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-25T00:00:20+09:00",
+  "updated_at": "2026-12-26T00:01:17+09:00",
   "period_days": 7,
   "tdnet_provider": "Yanoshin TDnet WEB-API（非公式）",
-  "official_sources_checked": 56,
+  "official_sources_checked": 55,
   "official_sources_failed": [
+    "8801.T",
     "1928.T",
     "8227.T",
     "6902.T",
@@ -72,6 +73,69 @@
       "source": "公式IR",
       "category": "その他",
       "url": "https://prtimes.co.jp/ir/calendar.html"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "9470.T",
+      "company": "学研HD",
+      "title": "2026年12月25日 当社取締役会の実効性の分析・評価結果等の概要に関するお知らせ （292KB）",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.gakken.co.jp/ja/ir/news/auto_20261225503931/pdfFile.pdf"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "9470.T",
+      "company": "学研HD",
+      "title": "2026年12月25日 コーポレート・ガバナンスに関する報告書 2026/12/25 （236KB）",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.gakken.co.jp/ja/ir/news/auto_20261204591831/pdfFile.pdf"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "9861.T",
+      "company": "吉野家",
+      "title": "組織再編ならびに当社役員・本部長・部門長の人事異動に関するお知らせ",
+      "source": "公式IR",
+      "category": "人事・組織",
+      "url": "https://contents.xj-storage.jp/xcontents/AS08813/84b038af/1b10/4a36/99c5/79e78a3dd256/140120261225504132.pdf"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "2702.T",
+      "company": "マクドナルド",
+      "title": "マクドナルド:取締役の辞任に関するお知らせ",
+      "source": "TDnet",
+      "category": "その他",
+      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225503464.pdf"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "2816.T",
+      "company": "ダイショー",
+      "title": "PR情報 「酒処 鍋小屋2027 supported by ダイショー」詳細決定のお知らせ （ 1,741KB ）",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.daisho.co.jp/dw/wp-content/uploads/2026/12/「酒処-鍋小屋2027-supported-by-ダイショー」詳細決定のお知らせ.pdf"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "8591.T",
+      "company": "オリックス",
+      "title": "オリックス:オリックス株式会社の子会社（OPI・ITホールディングス株式会社）によるアイビーシー株式会社（証券コード：3920）に対する公開買付けの結果について",
+      "source": "TDnet",
+      "category": "M&A・事業",
+      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261221500333.pdf"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "6200.T",
+      "company": "インソース",
+      "title": "→ IR全力Q&Aはこちら",
+      "source": "公式IR",
+      "category": "その他",
+      "url": "https://www.insource.co.jp/ir/ir_faq/index.html"
     },
     {
       "date": "2026-12-24",
@@ -288,204 +352,6 @@
       "source": "公式IR",
       "category": "その他",
       "url": "https://www.insource.co.jp/gaiyo/news26122101.html"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "2897.T",
-      "company": "日清食品",
-      "title": "æ¥æ¸ é£åã°ã«ã¼ãã®ãã¬ã¹ãªãªã¼ã¹",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.nissin.com/jp/news/pressrelease/"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "2897.T",
-      "company": "日清食品",
-      "title": "ä¼ç¤¾äººäºã«ã¤ãã¦",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://cdn.nissin.com/gr-documents/attachments/news_posts/14025/23a607fb469a2154/original/20261218-1.pdf?1797558787"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "4063.T",
-      "company": "信越化学工業",
-      "title": "IR 2027年3月期第3四半期 決算発表予定日時を開示しました IR 12月1日放送の日経CNBC『トップに聞く』に社長の斉藤が出演いたしました IR 自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ pdf IR 自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ pdf その他 コンプライアンス相談・通報制度の変更について pdf ニュースリリース 信越化学、出光興産株式会社とカーボンニュートラルに向けて、 CO₂固定化材料「カルカーボ®」を配合したPVC材料を共同開発 pdf IR 2027年3月期半期報告書を掲載しました IR 自己株式取得に係る事項の決定に関するお知らせ pdf IR コミットメント型自己株式取得（FCSR）における事後調整のお知らせ pdf その他 2027年信越化学グループオリジナルカレンダーをプレゼントいたします 1/85 « 先頭 1 2 … 85 最後 »",
-      "source": "公式IR",
-      "category": "決算・業績",
-      "url": "https://www.shinetsu.co.jp/jp/category/news/ir/?paged=2"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "4063.T",
-      "company": "信越化学工業",
-      "title": "IR 2027年3月期第3四半期 決算発表予定日時を開示しました IR 12月1日放送の日経CNBC『トップに聞く』に社長の斉藤が出演いたしました IR 自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ pdf IR 自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ pdf その他 コンプライアンス相談・通報制度の変更について pdf ニュースリリース 信越化学、出光興産株式会社とカーボンニュートラルに向けて、 CO₂固定化材料「カルカーボ®」を配合したPVC材料を共同開発 pdf IR 2027年3月期半期報告書を掲載しました IR 自己株式取得に係る事項の決定に関するお知らせ pdf IR コミットメント型自己株式取得（FCSR）における事後調整のお知らせ pdf その他 2027年信越化学グループオリジナルカレンダーをプレゼントいたします 1/85 « 先頭 1 2 … 85 最後 »",
-      "source": "公式IR",
-      "category": "決算・業績",
-      "url": "https://www.shinetsu.co.jp/jp/category/news/ir/?paged=85"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "4063.T",
-      "company": "信越化学工業",
-      "title": "2026.12.18 IR 2027年3月期第3四半期 決算発表予定日時を開示しました",
-      "source": "公式IR",
-      "category": "決算・業績",
-      "url": "https://www.shinetsu.co.jp/jp/ir/ir-calendar/"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "7893.T",
-      "company": "プロネクサス",
-      "title": "プロネクサス:人事異動に関するお知らせ",
-      "source": "TDnet",
-      "category": "人事・組織",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599276.pdf"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "6200.T",
-      "company": "インソース",
-      "title": "組織変更及び人事異動に関するお知らせ",
-      "source": "公式IR",
-      "category": "人事・組織",
-      "url": "https://www.insource.co.jp/gaiyo/news26121803.html"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "6200.T",
-      "company": "インソース",
-      "title": "第24回定時株主総会終了のお知らせ",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.insource.co.jp/gaiyo/news26121802.html"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "6200.T",
-      "company": "インソース",
-      "title": "冬の自己研鑽キャンペーンに生成AI研修９講座を追加、1名9,800円でご提供 ～半日研修を中心に、12月24日から26日程を特別価格で開催",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.insource.co.jp/gaiyo/news26121801.html"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "6200.T",
-      "company": "インソース",
-      "title": "トップページ",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.insource.co.jp/index.html"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "6200.T",
-      "company": "インソース",
-      "title": "インソース:組織変更及び人事異動に関するお知らせ",
-      "source": "TDnet",
-      "category": "人事・組織",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261217598137.pdf"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "6200.T",
-      "company": "インソース",
-      "title": "→ IR全力Q&Aはこちら",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.insource.co.jp/ir/ir_faq/index.html"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "6200.T",
-      "company": "インソース",
-      "title": "→ IRニュース・情報一覧はこちら",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.insource.co.jp/gaiyo/news2027.html?newsType=IR"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "2612.T",
-      "company": "かどや",
-      "title": "次のページ",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.kadoya.com/ir/news/page/2/"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "2612.T",
-      "company": "かどや",
-      "title": "最後のページ",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.kadoya.com/ir/news/page/19/"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "2612.T",
-      "company": "かどや",
-      "title": "ブランド 商品カテゴリ 商品カテゴリのメニューを開く 商品カテゴリTOP 純正ごま油 セサミオイル らー油 いりごま・すりごま ねりごま コラボ商品 オンラインショップ 業務用商品 商品カテゴリ 純正ごま油 セサミオイル らー油 いりごま・すりごま ねりごま コラボ商品 オンラインショップ 業務用商品 かどやレシピ かどやレシピのメニューを開く かどやレシピTOP ご飯・パン・粉物 おかず・一品 パスタ・麺類 スープ・汁物 お菓子 おつまみ その他 かどやレシピ ご飯・パン・粉物 おかず・一品 パスタ・麺類 スープ・汁物 お菓子 おつまみ その他 IR情報のメニューを開く IR情報TOP 当社株式に対する公開買付けについて IRライブラリ 決算短信 決算説明会資料 有価証券報告書 株式情報 株主総会・定款 株主優待制度 株式に関するご案内 個人投資家向け 電子公告 免責事項 当社株式に対する 公開買付けについて IRライブラリ 決算短信 決算説明会資料 有価証券報告書 株式情報 株主総会・定款 株主優待制度 株式に関するご案内 個人投資家向け 電子公告 免責事項 企業情報 企業情報のメニューを開く 企業情報TOP ごあいさつ パーパス・ビジョン・バリュー 会社概要・組織図 事業所・アクセス グループ会社情報 ごまの価値創造 歴史 社会貢献活動 数字で見るかどや 企業情報 ごあいさつ パーパス・ ビジョン・ バリュー 会社概要・組織図 事業所・アクセス グループ会社情報 ごまの価値創造 歴史 社会貢献活動 数字で見るかどや 採用情報 採用情報のメニューを開く 新卒採用者向けサイト マイナビ 2026 採用情報 新卒採用者向けサイト マイナビ 2026 株式公開買付け（TOB）について JA / EN お問い合わせ HOME 当社株式に対する 公開買付けについて IRライブラリ 決算短信 決算説明会資料 有価証券報告書 株式情報 株主総会・定款 株主優待制度 株式に関するご案内 個人投資家向け 電子公告 免責事項 株価情報 株価情報はYahoo!ファイナンスにてご確認ください Yahoo!ファイナンスを見る （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ 株式会社ITG-Gホールディングスによる公開買付届出書の訂正届出書の提出に伴う「かどや製油株式会社（証券コード：2612）の普通株式に対する公開買付けの開始に関するお知らせ」の変更に関するお知らせ （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ 株式会社ITG-Gホールディングスによる公開買付届出書の訂正届出書の提出に伴う「かどや製油株式会社（証券コード：2612）の普通株式に対する公開買付けの開始に関するお知らせ」の変更に関するお知らせ （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ 当社に関する一部報道について （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ 株式会社ITG-Gホールディングスによる公開買付届出書の訂正届出書の提出に伴う「かどや製油株式会社（証券コード：2612）の普通株式に対する公開買付けの開始に関するお知らせ」の変更に関するお知らせ （変更）「株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ 1 2 3 4 5 TOP ブランド 商品カテゴリ 商品カテゴリのメニューを開く 商品カテゴリTOP 純正ごま油 セサミオイル らー油 いりごま・すりごま ねりごま コラボ商品 オンラインショップ 業務用商品 かどやレシピ かどやレシピのメニューを開く かどやレシピTOP ご飯・パン・粉物 おかず・一品 パスタ・麺類 スープ・汁物 お菓子 おつまみ その他 IR情報のメニューを開く IR情報TOP 当社株式に対する 公開買付けについて IRライブラリ 決算短信 決算説明会資料 有価証券報告書 株式情報 株主総会・定款 株主優待制度 株式に関するご案内 個人投資家向け 電子公告 免責事項 企業情報 企業情報のメニューを開く 企業情報TOP ごあいさつ パーパス・ビジョン・バリュー 会社概要・組織図 事業所・アクセス グループ会社情報 ごまの価値創造 歴史 社会貢献活動 数字で見るかどや 採用情報 お問い合わせ かどや 公式SNS プライバシーポリシー クッキーポリシー ソーシャルメディアポリシー カスタマーハラスメント対応方針 Copyright © Kadoya Sesame Mills Inc. All rights reserved. このウェブサイトではサイトの利便性の向上を目的にクッキーを使用します。ブラウザの設定によりクッキーの機能を変更することもできます。 詳細は クッキーポリシー についてをご覧ください。サイトを閲覧いただく際には、クッキーの使用に同意いただく必要があります。 同意する",
-      "source": "公式IR",
-      "category": "決算・業績",
-      "url": "https://www.kadoya.com/"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "2612.T",
-      "company": "かどや",
-      "title": "クッキーポリシー",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://www.kadoya.com/cookie-policy/"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "2612.T",
-      "company": "かどや",
-      "title": "かどや製油:（株）ITG-Gホールディングスによる公開買付届出書の訂正に伴う「かどや製油（株）の普通株式に対する公開買付けの開始に関するお知らせ」の変更について",
-      "source": "TDnet",
-      "category": "M&A・事業",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599669.pdf"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "2612.T",
-      "company": "かどや",
-      "title": "かどや製油:（変更）「株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
-      "source": "TDnet",
-      "category": "M&A・事業",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599472.pdf"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "2612.T",
-      "company": "かどや",
-      "title": "Yahoo!ファイナンスを見る",
-      "source": "公式IR",
-      "category": "その他",
-      "url": "https://finance.yahoo.co.jp/quote/2612.T"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "2612.T",
-      "company": "かどや",
-      "title": "2026.12.18 NEW （変更）「 株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
-      "source": "公式IR",
-      "category": "M&A・事業",
-      "url": "https://www.kadoya.com/ir/news/%ef%bc%88%e5%a4%89%e6%9b%b4%ef%bc%89%e3%80%8c-%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%beitg-g%e3%83%9b%e3%83%bc%e3%83%ab%e3%83%87%e3%82%a3%e3%83%b3%e3%82%b0%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e5%bd%93-10/"
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "2612.T",
-      "company": "かどや",
-      "title": "2026.12.18 NEW 株式会社ITG-Gホールディングスによる公開買付届出書の訂正届出書の提出に伴う「かどや製油株式会社（証券コード：2612）の普通株式に対する公開買付けの開始に関するお知らせ」の変更に関するお知らせ",
-      "source": "公式IR",
-      "category": "M&A・事業",
-      "url": "https://www.kadoya.com/ir/news/%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%beitg-g%e3%83%9b%e3%83%bc%e3%83%ab%e3%83%87%e3%82%a3%e3%83%b3%e3%82%b0%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e5%85%ac%e9%96%8b%e8%b2%b7%e4%bb%98%e5%b1%8a%e5%87%ba-4/"
     }
   ]
 }
